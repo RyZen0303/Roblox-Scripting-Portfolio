@@ -8,17 +8,11 @@ I build complete gameplay experiences by combining scripting, 3D modeling, and U
 
 ## At a Glance
 
-| Area | Focus |
-|---|---|
-| **Scripting** | Gameplay systems, client/server logic, combat, physics, and system integration |
-| **3D Modeling** | Creating and integrating 3D models and game assets |
-| **UI Design** | Designing and implementing user interfaces, HUDs, and menus |
-
-My areas of work, ordered by strength:
-
-1. **Scripter — strongest area**
-2. **3D Modeler**
-3. **UI Designer**
+| Priority | Area | Focus |
+|---|---|---|
+| **1** | **Scripting** | Gameplay systems, client/server logic, combat, physics, and system integration |
+| **2** | **3D Modeling** | Creating and integrating 3D models and game assets |
+| **3** | **UI Design** | Designing and implementing user interfaces, HUDs, and menus |
 
 **Core focus:** `Luau` · `Gameplay Systems` · `Client–Server Architecture` · `3D Modeling` · `UI Design` · `System Integration`
 
