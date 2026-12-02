@@ -20,6 +20,7 @@ I build complete gameplay experiences by combining scripting, 3D modeling, and U
 
 - [Core Capabilities](#core-capabilities)
 - [Full-Stack Solo Development](#full-stack-solo-development)
+- [Playable Experience](#playable-experience)
 - [Video Showcase](#video-showcase)
 - [Tools & Technologies](#tools--technologies)
 - [Contact](#contact)
@@ -67,6 +68,12 @@ My development scope includes:
 - Connecting scripts, modules, RemoteEvents, data, UI, and 3D assets
 - Integrating individual systems into the existing game
 - Delivering features as functional parts of a complete gameplay experience
+
+---
+
+## Playable Experience
+
+[**Open Experience on Roblox**](https://www.roblox.com/share?code=5a6cebfd2bc0c74bad8d07576d504375&type=ExperienceDetails&stamp=1796227230509)
 
 ---
 
