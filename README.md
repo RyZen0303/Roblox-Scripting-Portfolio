@@ -16,7 +16,7 @@ I build complete gameplay experiences by combining these disciplines, rather tha
 
 **Focus:** `Luau` · `Gameplay Systems` · `Client–Server Architecture` · `3D Modeling` · `UI Design` · `System Integration`
 
-[Live Project](#live-project) · [Video Showcase](#video-showcase) · [Core Capabilities](#core-capabilities) · [Contact](#contact)
+[Video Showcase](#video-showcase) · [Core Capabilities](#core-capabilities) · [Contact](#contact)
 
 ---
 
@@ -57,14 +57,6 @@ My development scope includes:
 - Connecting scripts, modules, RemoteEvents, data, UI, and 3D assets.
 - Integrating individual systems into the existing game.
 - Delivering features as functional parts of a complete gameplay experience.
-
----
-
-## Live Project
-
-### Land Warfare
-
-[Play Land Warfare on Roblox](https://www.roblox.com/games/135957532628682/Land-Warfare)
 
 ---
 
