@@ -1,5 +1,7 @@
 # RyZen — Solo Roblox Developer
 
+[![Portfolio Rated 77/100 - Gold](https://rohire.dev/api/portfolio-rater/badge/374?style=modern&v=rohire-modern-v8)](https://rohire.dev/portfolio-rater?id=374)
+
 > **Everything showcased in this portfolio is the work of one person: me.**
 
 I independently handle the work behind these showcases. There is no separate team of scripters, modelers, or UI designers responsible for the results shown here.
