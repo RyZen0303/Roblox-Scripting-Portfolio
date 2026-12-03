@@ -6,11 +6,13 @@
 
 I independently handle the work behind these showcases. There is no separate team of scripters, modelers, or UI designers responsible for the results shown here.
 
-My areas of work, ordered by strength:
+## My Areas of Work
 
-1. **Scripter — strongest area:** gameplay systems, client/server logic, combat, physics, and system integration.
-2. **3D Modeler:** creating and integrating 3D models and game assets.
-3. **UI Designer:** designing and implementing user interfaces, HUDs, and menus.
+| Area | Scope of Work | Focus |
+|---|---|---|
+| **Scripting** | Gameplay systems, client/server logic, combat, physics, and system integration | **Primary strength** |
+| **3D Modeling** | Creating 3D models and game assets, then preparing and integrating them into projects | Additional discipline |
+| **UI Design** | Designing and implementing interfaces, HUDs, menus, and mobile controls | Additional discipline |
 
 I build complete gameplay experiences by combining these disciplines, rather than contributing code alone.
 
@@ -141,8 +143,10 @@ https://github.com/user-attachments/assets/bbd83697-1c7f-41c5-883f-3abcf94796ac
 
 ## Contact
 
+Interested in working together or need a Roblox developer for a project?
+
+**[Contact me by email](mailto:raweroj2552@gmail.com)** for project inquiries.
+
 - **Roblox Username:** `Inoob_5546`
 - **GitHub:** [RyZen0303](https://github.com/RyZen0303)
-- **Email:** 'raweroj2552@gmail.com'
-
-For project inquiries, feel free to reach out through GitHub or Roblox.
+- **Email:** [raweroj2552@gmail.com](mailto:raweroj2552@gmail.com)
