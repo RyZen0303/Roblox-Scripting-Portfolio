@@ -16,47 +16,61 @@ I build complete gameplay experiences by combining these disciplines, rather tha
 
 **Focus:** `Luau` · `Gameplay Systems` · `Client–Server Architecture` · `3D Modeling` · `UI Design` · `System Integration`
 
-[Video Showcase](#video-showcase) · [Core Capabilities](#core-capabilities) · [Contact](#contact)
+[Live Project](#live-project) · [Core Capabilities](#core-capabilities) · [Video Showcase](#video-showcase) · [Contact](#contact)
+
+---
+
+## Live Project
+
+### Land Warfare
+
+[![Play Land Warfare](https://img.shields.io/badge/Roblox-Play%20Land%20Warfare-00A2FF?logo=roblox&logoColor=white)](https://www.roblox.com/games/135957532628682/Land-Warfare)
+
+A published Roblox project demonstrating my work in a live game environment.
 
 ---
 
 ## Core Capabilities
 
-### Scripting & Gameplay Architecture
-- Client-side and server-side gameplay development
-- Modular gameplay systems and script integration
+### Scripting & Gameplay Systems
+
+**Gameplay Development**
+- Gameplay mechanics, combat systems, and player interactions
 - Weapon, firing, and projectile systems
-- Combat mechanics, damage handling, and gameplay state
+- Damage handling and gameplay state management
+
+**Client–Server Architecture**
+- Client-side and server-side gameplay logic
 - RemoteEvent communication and server-side validation
-- DataStore integration and persistent player data
+- Modular systems, script organization, and integration
+
+**Data & Persistence**
+- DataStore integration
+- Persistent player data: saving and loading
+
+**Physics & Controls**
 - Custom vehicle physics and Spherecast-based suspension
-- Camera, aiming, player input, and interaction systems
+- Camera, aiming, and player input systems
 
 ### 3D Modeling & Asset Integration
-- 3D model and game asset creation
+
+- Creating 3D models and game assets
 - Preparing and integrating assets into Roblox projects
 - Connecting models and assets with gameplay systems
 
 ### UI Design & Implementation
-- HUD and menu design
-- Interactive user interface implementation
-- Mobile touch interfaces and player-facing controls
-- UI behavior and integration with gameplay systems
+
+- HUDs, menus, and player-facing interfaces
+- Interactive UI behavior and gameplay integration
+- Mobile touch interfaces and controls
 
 ---
 
 ## Full-Stack Solo Development
 
-I can take responsibility for a feature across the parts of a Roblox game it depends on—not only one isolated script.
+I can take responsibility for a feature across the different parts of a Roblox game it depends on, rather than working on an isolated script.
 
-My development scope includes:
-- Planning and implementing gameplay features.
-- Building both client-side and server-side components.
-- Creating and integrating 3D models and assets.
-- Designing and implementing user interfaces.
-- Connecting scripts, modules, RemoteEvents, data, UI, and 3D assets.
-- Integrating individual systems into the existing game.
-- Delivering features as functional parts of a complete gameplay experience.
+This includes planning and implementing gameplay features, building client and server components, creating and integrating 3D assets, designing interfaces, and connecting everything into the existing game.
 
 ---
 
