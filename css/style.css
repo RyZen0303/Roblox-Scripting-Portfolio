@@ -1,6 +1,6 @@
 :root {
   --page-bg: #080808;
-  --card-bg: #111;
+  --card-bg: #000;
   --text: #f2f2f2;
   --muted: #999;
   --accent: #8655d9;
@@ -104,6 +104,19 @@ body {
   background: var(--card-bg);
 }
 
+.experience-card {
+  border: 0;
+  padding-left: 0;
+}
+
+.info-card h2 {
+  margin: 0 0 28px;
+  font-family: "Agency FB", "Arial Narrow", Arial, sans-serif;
+  font-size: clamp(30px, 3vw, 42px);
+  font-weight: 500;
+  line-height: 1;
+}
+
 .card-kicker {
   margin: 0 0 34px;
   color: var(--accent);
@@ -112,20 +125,35 @@ body {
   letter-spacing: 0.14em;
 }
 
-.info-card h2 {
-  margin: 0 0 12px;
-  font-family: "Agency FB", "Arial Narrow", Arial, sans-serif;
-  font-size: clamp(30px, 3vw, 42px);
-  font-weight: 500;
-  line-height: 1;
-}
-
 .info-card > p:last-child {
   max-width: 520px;
   margin: 0;
   color: var(--muted);
   font-size: 14px;
   line-height: 1.6;
+}
+
+.software-list {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 34px;
+}
+
+.software-item {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  min-height: 58px;
+  color: var(--text);
+  font-size: 14px;
+}
+
+.software-item img {
+  display: block;
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
 }
 
 @media (max-width: 640px) {
@@ -163,8 +191,16 @@ body {
     padding: 24px;
   }
 
+  .experience-card {
+    padding-left: 0;
+  }
+
   .card-kicker {
     margin-bottom: 26px;
+  }
+
+  .software-list {
+    gap: 22px;
   }
 }
 
