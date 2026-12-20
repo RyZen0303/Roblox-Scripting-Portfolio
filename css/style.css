@@ -768,3 +768,24 @@ body {
     width: clamp(130px, 38vw, 210px);
   }
 }
+
+
+.modeling-feature img {
+  opacity: 0;
+}
+
+.modeling-feature.is-visible img {
+  animation: modeling-logo-fade-in 800ms ease-out forwards;
+}
+
+@keyframes modeling-logo-fade-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .modeling-feature.is-visible img {
+    animation: none;
+    opacity: 1;
+  }
+}

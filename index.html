@@ -183,7 +183,17 @@
     const page = document.querySelector(".page");
     page.classList.toggle("is-non-scripting", tab.id !== "tab-scripting");
     page.classList.toggle("is-modeling", tab.id === "tab-modeling");
-    document.getElementById("modeling-feature").hidden = tab.id !== "tab-modeling";
+    const modelingFeature = document.getElementById("modeling-feature");
+    const modelingLogo = modelingFeature.querySelector("img");
+    const isModeling = tab.id === "tab-modeling";
+
+    modelingFeature.classList.remove("is-visible");
+    modelingFeature.hidden = !isModeling;
+
+    if (isModeling) {
+      void modelingLogo.offsetWidth;
+      modelingFeature.classList.add("is-visible");
+    }
 
     tabs.forEach(item => {
       const selected = item === tab;
