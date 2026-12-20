@@ -124,6 +124,7 @@ body {
 
 .experience-card {
   border: 0;
+  background: transparent;
 }
 
 .projects-card {
