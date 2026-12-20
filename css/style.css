@@ -324,12 +324,23 @@ body {
 }
 
 .showcase-row {
+  position: relative;
   display: grid;
-  grid-template-columns: minmax(0, 1.35fr) minmax(260px, 0.85fr);
+  grid-template-columns: minmax(0, 0.675fr) minmax(260px, 1.525fr);
   align-items: center;
   gap: clamp(28px, 4vw, 64px);
-  padding: 0 0 28px;
+  padding: 0 0 28px 24px;
   border-bottom: 1px solid var(--border);
+}
+
+.showcase-row::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 28px;
+  left: 0;
+  width: 3px;
+  background: var(--accent);
 }
 
 .showcase-video {
@@ -411,7 +422,11 @@ body {
   .showcase-row {
     grid-template-columns: 1fr;
     gap: 16px;
-    padding-bottom: 24px;
+    padding: 0 0 24px 18px;
+  }
+
+  .showcase-row::before {
+    bottom: 24px;
   }
 
   .showcase-copy {
