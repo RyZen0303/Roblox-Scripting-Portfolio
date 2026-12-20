@@ -279,3 +279,141 @@ body {
     display: none;
   }
 }
+
+
+.showcase-section {
+  margin-top: 112px;
+  padding-bottom: 72px;
+}
+
+.showcase-heading {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 32px;
+  margin-bottom: 28px;
+}
+
+.section-kicker {
+  margin: 0 0 12px;
+  color: var(--accent);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+}
+
+.showcase-heading h2 {
+  margin: 0;
+  font-family: "Agency FB", "Arial Narrow", Arial, sans-serif;
+  font-size: clamp(42px, 5vw, 64px);
+  font-weight: 500;
+  line-height: 0.95;
+}
+
+.showcase-intro {
+  max-width: 340px;
+  margin: 0 0 4px;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.showcase-track {
+  display: grid;
+  grid-auto-columns: clamp(280px, 34vw, 440px);
+  grid-auto-flow: column;
+  gap: 18px;
+  overflow-x: auto;
+  overscroll-behavior-inline: contain;
+  padding: 2px 2px 18px;
+  scroll-snap-type: x mandatory;
+  scrollbar-color: #45404d transparent;
+  scrollbar-width: thin;
+}
+
+.showcase-card {
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  background: #080808;
+  scroll-snap-align: start;
+  transition: border-color 180ms ease, transform 180ms ease;
+}
+
+.showcase-card:hover {
+  border-color: rgba(134, 85, 217, 0.55);
+  transform: translateY(-3px);
+}
+
+.showcase-video {
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 16 / 9;
+  background: #050505;
+}
+
+.showcase-video video {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.showcase-index {
+  position: absolute;
+  top: 12px;
+  left: 14px;
+  padding: 5px 8px;
+  color: #fff;
+  background: rgba(0, 0, 0, 0.72);
+  font-family: "Oxanium", sans-serif;
+  font-size: 12px;
+  pointer-events: none;
+}
+
+.showcase-copy {
+  min-height: 126px;
+  padding: 18px 20px 20px;
+}
+
+.showcase-copy h3 {
+  margin: 0 0 10px;
+  color: var(--text);
+  font-family: "Agency FB", "Arial Narrow", Arial, sans-serif;
+  font-size: 26px;
+  font-weight: 500;
+  line-height: 1.05;
+}
+
+.showcase-copy p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.65;
+}
+
+@media (max-width: 760px) {
+  .showcase-section {
+    margin-top: 76px;
+    padding-bottom: 40px;
+  }
+
+  .showcase-heading {
+    display: block;
+    margin-bottom: 20px;
+  }
+
+  .showcase-intro {
+    margin-top: 14px;
+  }
+
+  .showcase-track {
+    grid-auto-columns: min(82vw, 380px);
+    gap: 12px;
+  }
+
+  .showcase-copy {
+    min-height: 120px;
+    padding: 16px;
+  }
+}
