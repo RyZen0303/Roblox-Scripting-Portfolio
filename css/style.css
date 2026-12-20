@@ -906,11 +906,13 @@ body {
 
 
 .modeling-shading-card {
+  min-height: 360px;
   display: flex;
-  justify-content: center;
+  justify-content: space-between;
   align-items: center;
+  gap: 36px;
   margin-top: 20px;
-  padding: clamp(20px, 3vw, 36px);
+  padding: clamp(24px, 4vw, 48px);
   overflow: hidden;
   border: 1px solid var(--border);
   background: #050505;
@@ -920,10 +922,36 @@ body {
   display: none !important;
 }
 
+.modeling-shading-copy {
+  flex: 0 0 30%;
+  min-width: 180px;
+}
+
+.modeling-shading-copy .section-kicker {
+  margin-bottom: 18px;
+  font-size: clamp(16px, 1.6vw, 20px);
+  letter-spacing: 0.14em;
+}
+
+.modeling-shading-copy h2 {
+  margin: 0 0 12px;
+  font-family: "Agency FB", "Arial Narrow", Arial, sans-serif;
+  font-size: clamp(42px, 5vw, 64px);
+  font-weight: 500;
+  line-height: 0.95;
+}
+
+.modeling-shading-copy > p:last-child {
+  margin: 0;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.7;
+}
+
 .modeling-shading-card img {
   display: block;
-  width: 100%;
-  max-height: 560px;
+  width: 68%;
+  max-height: 440px;
   object-fit: contain;
   opacity: 0;
 }
@@ -934,10 +962,25 @@ body {
 
 @media (max-width: 760px) {
   .modeling-shading-card {
+    min-height: 0;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 24px;
     margin-top: 14px;
-    padding: 16px;
+    padding: 24px;
   }
+
+  .modeling-shading-copy {
+    flex-basis: auto;
+    min-width: 0;
+  }
+
+  .modeling-shading-copy .section-kicker {
+    font-size: 16px;
+  }
+
   .modeling-shading-card img {
+    width: 100%;
     max-height: 360px;
   }
 }
