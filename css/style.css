@@ -77,21 +77,21 @@ body {
   left: 38px;
   margin: 0;
   color: var(--text);
-  font-family: "Agency FB", "Arial Narrow", Arial, sans-serif;
-  font-weight: 500;
   line-height: 0.9;
 }
 
 .hero-name {
   top: 34px;
   font-family: "Oxanium", sans-serif;
-  font-weight: 600;
-  font-size: clamp(42px, 5vw, 68px);
+  font-weight: 300;
+  font-size: 36px;
   letter-spacing: 0.015em;
 }
 
 .hero-role {
   bottom: 34px;
+  font-family: "Agency FB", "Arial Narrow", Arial, sans-serif;
+  font-weight: 500;
   font-size: clamp(52px, 7vw, 92px);
   letter-spacing: 0.01em;
 }
@@ -185,6 +185,7 @@ body {
 
   .hero-name {
     top: 24px;
+    font-size: 32px;
   }
 
   .hero-role {
