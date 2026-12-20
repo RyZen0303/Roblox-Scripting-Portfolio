@@ -859,12 +859,12 @@ body {
   letter-spacing: -0.025em;
 }
 
-.blender-wordmark img {
+.blender-wordmark .blender-mark {
   display: block;
   width: clamp(58px, 7vw, 86px);
   height: clamp(58px, 7vw, 86px);
-  object-fit: contain;
   flex: 0 0 auto;
+  color: var(--text);
 }
 
 @media (max-width: 760px) {
@@ -877,7 +877,7 @@ body {
     font-size: clamp(48px, 12vw, 68px);
   }
 
-  .blender-wordmark img {
+  .blender-wordmark .blender-mark {
     width: clamp(48px, 12vw, 66px);
     height: clamp(48px, 12vw, 66px);
   }
