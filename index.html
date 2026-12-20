@@ -29,6 +29,10 @@
       <p class="hero-role">Solo Dev</p>
     </section>
 
+    <section class="blender-logo" id="blender-logo" aria-label="Blender" hidden>
+      <img src="https://upload.wikimedia.org/wikipedia/commons/0/0c/Blender_logo_no_text.svg" alt="Blender">
+    </section>
+
     <section class="modeling-feature" id="modeling-feature" aria-label="3D Modeling project: RSR Knife" hidden>
       <div class="modeling-feature-copy">
         <p class="section-kicker">02 / 3D MODELING</p>
@@ -189,14 +193,16 @@
     page.classList.toggle("is-non-scripting", tab.id !== "tab-scripting");
     page.classList.toggle("is-modeling", tab.id === "tab-modeling");
     const modelingFeature = document.getElementById("modeling-feature");
-    const modelingLogo = modelingFeature.querySelector("img");
+    const blenderLogo = document.getElementById("blender-logo");
+    const modelingImage = modelingFeature.querySelector("img");
     const isModeling = tab.id === "tab-modeling";
 
+    blenderLogo.hidden = !isModeling;
     modelingFeature.classList.remove("is-visible");
     modelingFeature.hidden = !isModeling;
 
     if (isModeling) {
-      void modelingLogo.offsetWidth;
+      void modelingImage.offsetWidth;
       modelingFeature.classList.add("is-visible");
     }
 

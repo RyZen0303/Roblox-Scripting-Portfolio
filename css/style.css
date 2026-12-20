@@ -831,3 +831,30 @@ body {
     opacity: 1;
   }
 }
+
+
+.blender-logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 190px;
+  padding: 28px 24px 20px;
+}
+
+.blender-logo[hidden] {
+  display: none !important;
+}
+
+.blender-logo img {
+  display: block;
+  width: clamp(110px, 15vw, 170px);
+  height: auto;
+  object-fit: contain;
+}
+
+@media (max-width: 760px) {
+  .blender-logo {
+    min-height: 150px;
+    padding: 22px 20px 16px;
+  }
+}
