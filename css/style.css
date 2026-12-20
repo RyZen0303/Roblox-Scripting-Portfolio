@@ -1,0 +1,119 @@
+:root {
+  --page-bg: #080808;
+  --text: #f2f2f2;
+  --accent: #8655d9;
+  --border: #292929;
+}
+
+@font-face {
+  font-family: "Agency FB";
+  src: local("Agency FB");
+  font-display: swap;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-height: 100%;
+  background: var(--page-bg);
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  background: var(--page-bg);
+  color: var(--text);
+  font-family: Arial, sans-serif;
+}
+
+.page {
+  width: calc(100% - 64px);
+  max-width: 1440px;
+  margin: 32px auto;
+}
+
+.hero-card {
+  position: relative;
+  isolation: isolate;
+  width: 100%;
+  height: clamp(430px, 52vw, 680px);
+  min-height: 430px;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  background: #111;
+}
+
+.hero-video {
+  position: absolute;
+  z-index: -2;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.hero-shade {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background:
+    linear-gradient(to top, rgba(0, 0, 0, 0.88), rgba(0, 0, 0, 0.08) 52%, transparent 76%),
+    linear-gradient(to bottom, rgba(0, 0, 0, 0.22), transparent 24%);
+}
+
+.hero-name,
+.hero-role {
+  position: absolute;
+  left: 34px;
+  margin: 0;
+  color: var(--text);
+  font-family: "Agency FB", "Arial Narrow", Arial, sans-serif;
+  font-weight: 500;
+  line-height: 0.9;
+}
+
+.hero-name {
+  top: 28px;
+  font-size: clamp(38px, 5vw, 64px);
+  letter-spacing: 0.015em;
+}
+
+.hero-role {
+  bottom: 30px;
+  font-size: clamp(46px, 7vw, 88px);
+  letter-spacing: 0.01em;
+}
+
+@media (max-width: 640px) {
+  .page {
+    width: calc(100% - 28px);
+    margin: 14px auto;
+  }
+
+  .hero-card {
+    min-height: 380px;
+    height: 68vh;
+  }
+
+  .hero-name,
+  .hero-role {
+    left: 22px;
+  }
+
+  .hero-name {
+    top: 22px;
+  }
+
+  .hero-role {
+    bottom: 22px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-video {
+    display: none;
+  }
+}
