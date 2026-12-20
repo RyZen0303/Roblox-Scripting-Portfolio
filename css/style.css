@@ -1,6 +1,8 @@
 :root {
   --page-bg: #080808;
+  --card-bg: #111;
   --text: #f2f2f2;
+  --muted: #999;
   --accent: #8655d9;
   --border: #292929;
 }
@@ -38,8 +40,9 @@ body {
   position: relative;
   isolation: isolate;
   width: 100%;
-  height: clamp(430px, 52vw, 680px);
-  min-height: 430px;
+  height: 50vh;
+  min-height: 420px;
+  max-height: 680px;
   overflow: hidden;
   border: 1px solid var(--border);
   background: #111;
@@ -60,7 +63,7 @@ body {
   z-index: -1;
   inset: 0;
   background:
-    linear-gradient(to top, rgba(0, 0, 0, 0.88), rgba(0, 0, 0, 0.08) 52%, transparent 76%),
+    linear-gradient(to top, #000 0%, rgba(0, 0, 0, 0.96) 14%, rgba(0, 0, 0, 0.72) 32%, rgba(0, 0, 0, 0.24) 58%, transparent 82%),
     linear-gradient(to bottom, rgba(0, 0, 0, 0.22), transparent 24%);
 }
 
@@ -87,6 +90,44 @@ body {
   letter-spacing: 0.01em;
 }
 
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  margin-top: 18px;
+}
+
+.info-card {
+  min-height: 230px;
+  padding: 28px 30px;
+  border: 1px solid var(--border);
+  background: var(--card-bg);
+}
+
+.card-kicker {
+  margin: 0 0 34px;
+  color: var(--accent);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+}
+
+.info-card h2 {
+  margin: 0 0 12px;
+  font-family: "Agency FB", "Arial Narrow", Arial, sans-serif;
+  font-size: clamp(30px, 3vw, 42px);
+  font-weight: 500;
+  line-height: 1;
+}
+
+.info-card > p:last-child {
+  max-width: 520px;
+  margin: 0;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.6;
+}
+
 @media (max-width: 640px) {
   .page {
     width: calc(100% - 28px);
@@ -95,7 +136,7 @@ body {
 
   .hero-card {
     min-height: 380px;
-    height: 68vh;
+    height: 50vh;
   }
 
   .hero-name,
@@ -109,6 +150,21 @@ body {
 
   .hero-role {
     bottom: 22px;
+  }
+
+  .card-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+    margin-top: 12px;
+  }
+
+  .info-card {
+    min-height: 200px;
+    padding: 24px;
+  }
+
+  .card-kicker {
+    margin-bottom: 26px;
   }
 }
 
