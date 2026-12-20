@@ -610,19 +610,22 @@ body {
 .portfolio-tabs {
   display: flex;
   align-items: center;
-  gap: 34px;
-  margin: 0 0 34px;
+  justify-content: center;
+  gap: 28px;
+  width: max-content;
+  max-width: 100%;
+  margin: 24px auto 0;
   border-bottom: 1px solid var(--border);
 }
 
 .portfolio-tab {
   position: relative;
-  padding: 0 0 14px;
+  padding: 0 0 9px;
   border: 0;
   background: transparent;
   color: var(--muted);
   font-family: "Agency FB", "Arial Narrow", Arial, sans-serif;
-  font-size: 22px;
+  font-size: 18px;
   letter-spacing: 0.035em;
   text-transform: uppercase;
   cursor: pointer;
@@ -701,12 +704,12 @@ body {
   }
 
   .portfolio-tabs {
-    gap: clamp(18px, 5vw, 30px);
-    margin-bottom: 26px;
+    gap: clamp(16px, 4vw, 24px);
+    margin-top: 18px;
   }
 
   .portfolio-tab {
-    font-size: clamp(17px, 4.5vw, 21px);
+    font-size: clamp(15px, 4vw, 17px);
   }
 
   .portfolio-empty {
