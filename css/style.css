@@ -777,10 +777,7 @@ body {
 }
 
 .modeling-gallery {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  align-items: center;
-  gap: 16px;
+  display: block;
   width: 68%;
 }
 
@@ -809,8 +806,6 @@ body {
 
   .modeling-gallery {
     width: 100%;
-    grid-template-columns: 1fr;
-    gap: 20px;
   }
 
   .modeling-gallery img {
