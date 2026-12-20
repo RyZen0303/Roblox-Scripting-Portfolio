@@ -108,7 +108,7 @@ body {
 
 .card-grid {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  grid-template-columns: max-content minmax(0, 1fr);
   gap: 28px;
   margin-top: 28px;
   align-items: stretch;
@@ -123,7 +123,17 @@ body {
 }
 
 .experience-card {
-  border: 0;
+  width: fit-content;
+  max-width: 100%;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  transition: border-color 180ms ease, background-color 180ms ease, transform 180ms ease;
+}
+
+.experience-card:hover {
+  border-color: rgba(134, 85, 217, 0.65);
+  background: #08060b;
+  transform: translateY(-2px);
 }
 
 .info-card h2 {
@@ -174,6 +184,8 @@ body {
 }
 
 .software-item img[alt="Unreal Engine 4 logo"] {
+  width: 82px;
+  height: 82px;
   filter: brightness(0) invert(1);
 }
 
@@ -214,6 +226,7 @@ body {
   }
 
   .experience-card {
+    width: 100%;
     padding-left: 24px;
   }
 
