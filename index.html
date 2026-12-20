@@ -29,6 +29,10 @@
       <p class="hero-role">Solo Dev</p>
     </section>
 
+    <section class="modeling-feature" id="modeling-feature" aria-label="Blender 3D Modeling" hidden>
+      <img src="https://upload.wikimedia.org/wikipedia/commons/0/0c/Blender_logo_no_text.svg" alt="Blender">
+    </section>
+
     <section class="card-grid" aria-label="Portfolio sections">
       <article class="info-card experience-card">
         <h2>Experienced with</h2>
@@ -176,7 +180,10 @@
   const tabs = Array.from(document.querySelectorAll(".portfolio-tab"));
 
   function activateTab(tab, moveFocus = false) {
-    document.querySelector(".page").classList.toggle("is-non-scripting", tab.id !== "tab-scripting");
+    const page = document.querySelector(".page");
+    page.classList.toggle("is-non-scripting", tab.id !== "tab-scripting");
+    page.classList.toggle("is-modeling", tab.id === "tab-modeling");
+    document.getElementById("modeling-feature").hidden = tab.id !== "tab-modeling";
 
     tabs.forEach(item => {
       const selected = item === tab;

@@ -734,3 +734,37 @@ body {
 .page.is-non-scripting .hero-card {
   display: none;
 }
+
+
+.page.is-modeling .card-grid {
+  display: none;
+}
+
+.modeling-feature {
+  min-height: 230px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 30px;
+}
+
+.modeling-feature[hidden] {
+  display: none !important;
+}
+
+.modeling-feature img {
+  display: block;
+  width: clamp(150px, 22vw, 280px);
+  height: auto;
+  object-fit: contain;
+}
+
+@media (max-width: 760px) {
+  .modeling-feature {
+    min-height: 190px;
+  }
+
+  .modeling-feature img {
+    width: clamp(130px, 38vw, 210px);
+  }
+}
