@@ -40,7 +40,9 @@ body {
   position: relative;
   isolation: isolate;
   width: 100%;
-  height: clamp(420px, 52vw, 620px);
+  height: 50vh;
+  min-height: 0;
+  max-height: none;
   overflow: hidden;
   border: 1px solid var(--border);
   background: #000;
