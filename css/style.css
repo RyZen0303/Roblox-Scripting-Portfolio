@@ -845,16 +845,40 @@ body {
   display: none !important;
 }
 
-.blender-logo img {
+.blender-wordmark {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+  margin: 0;
+  color: var(--text);
+  font-family: "Agency FB", "Arial Narrow", Arial, sans-serif;
+  font-size: clamp(58px, 7vw, 88px);
+  font-weight: 500;
+  line-height: 0.9;
+  letter-spacing: -0.025em;
+}
+
+.blender-wordmark img {
   display: block;
-  width: clamp(110px, 15vw, 170px);
-  height: auto;
+  width: clamp(58px, 7vw, 86px);
+  height: clamp(58px, 7vw, 86px);
   object-fit: contain;
+  flex: 0 0 auto;
 }
 
 @media (max-width: 760px) {
   .blender-logo {
     min-height: 150px;
     padding: 22px 20px 16px;
+  }
+
+  .blender-wordmark {
+    font-size: clamp(48px, 12vw, 68px);
+  }
+
+  .blender-wordmark img {
+    width: clamp(48px, 12vw, 66px);
+    height: clamp(48px, 12vw, 66px);
   }
 }
