@@ -549,3 +549,156 @@ body {
     grid-template-columns: 1fr;
   }
 }
+
+
+.scroll-cue {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+  margin: 34px auto 26px;
+  color: var(--muted);
+  opacity: 1;
+  transition: opacity 500ms ease;
+}
+
+.scroll-cue.is-hidden {
+  opacity: 0;
+  pointer-events: none;
+}
+
+.scroll-cue-arrows {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  height: 28px;
+  color: var(--accent);
+  animation: scroll-cue-bob 1.25s ease-in-out infinite;
+}
+
+.scroll-cue-arrows span {
+  display: block;
+  height: 12px;
+  font-family: Arial, sans-serif;
+  font-size: 25px;
+  font-weight: 300;
+  line-height: 0.65;
+}
+
+.scroll-cue-arrows span + span {
+  opacity: 0.55;
+}
+
+.scroll-cue-label {
+  font-size: 10px;
+  letter-spacing: 0.08em;
+}
+
+@keyframes scroll-cue-bob {
+  0%, 100% { transform: translateY(-3px); }
+  50% { transform: translateY(5px); }
+}
+
+.portfolio-tabs {
+  display: flex;
+  align-items: center;
+  gap: 34px;
+  margin: 0 0 34px;
+  border-bottom: 1px solid var(--border);
+}
+
+.portfolio-tab {
+  position: relative;
+  padding: 0 0 14px;
+  border: 0;
+  background: transparent;
+  color: var(--muted);
+  font-family: "Agency FB", "Arial Narrow", Arial, sans-serif;
+  font-size: 22px;
+  letter-spacing: 0.035em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: color 160ms ease;
+}
+
+.portfolio-tab::after {
+  content: "";
+  position: absolute;
+  right: 0;
+  bottom: -1px;
+  left: 0;
+  height: 2px;
+  background: var(--accent);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 160ms ease;
+}
+
+.portfolio-tab:hover,
+.portfolio-tab.is-active {
+  color: var(--text);
+}
+
+.portfolio-tab.is-active::after {
+  transform: scaleX(1);
+}
+
+.portfolio-tab:focus-visible {
+  outline: 1px solid var(--accent);
+  outline-offset: 5px;
+}
+
+.portfolio-panel[hidden],
+.portfolio-empty[hidden] {
+  display: none !important;
+}
+
+.portfolio-empty {
+  min-height: 300px;
+  padding: 36px 0 72px;
+}
+
+.portfolio-empty h2 {
+  margin: 0 0 14px;
+  font-family: "Agency FB", "Arial Narrow", Arial, sans-serif;
+  font-size: clamp(42px, 5vw, 64px);
+  font-weight: 500;
+  line-height: 0.95;
+}
+
+.portfolio-empty > p:last-child {
+  margin: 0;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+@media (max-width: 760px) {
+  .scroll-cue {
+    margin: 26px auto 22px;
+  }
+
+  .portfolio-tabs {
+    gap: clamp(18px, 5vw, 30px);
+    margin-bottom: 26px;
+  }
+
+  .portfolio-tab {
+    font-size: clamp(17px, 4.5vw, 21px);
+  }
+
+  .portfolio-empty {
+    min-height: 240px;
+    padding-top: 28px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .scroll-cue-arrows {
+    animation: none;
+  }
+
+  .scroll-cue {
+    transition: none;
+  }
+}

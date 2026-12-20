@@ -38,93 +38,118 @@
         </div>
       </article>
 
-      <a class="info-card projects-card" href="past-work.html" aria-label="Explore past work">
-        <h2>Others</h2>
+      <a class="info-card projects-card" href="past-work.html" aria-label="Explore additional work">
+        <h2>Additional Work</h2>
         <p>Previous freelance work and projects for others.</p>
         <span class="card-arrow" aria-hidden="true">&gt;</span>
       </a>
     </section>
 
-    <section class="showcase-section" id="video-showcase" aria-labelledby="showcase-title">
-      <div class="showcase-heading">
-        <div>
-          <p class="section-kicker">01 / PORTFOLIO</p>
-          <h2 id="showcase-title">Video Showcase</h2>
+    <div class="scroll-cue" id="scroll-cue" aria-hidden="true">
+      <span class="scroll-cue-arrows"><span>⌄</span><span>⌄</span></span>
+      <span class="scroll-cue-label">Scroll down to see more</span>
+    </div>
+
+    <div class="portfolio-tabs" role="tablist" aria-label="Portfolio categories">
+      <button class="portfolio-tab is-active" id="tab-scripting" type="button" role="tab" aria-selected="true" aria-controls="panel-scripting" tabindex="0">Scripting</button>
+      <button class="portfolio-tab" id="tab-modeling" type="button" role="tab" aria-selected="false" aria-controls="panel-modeling" tabindex="-1">3D Modeling</button>
+      <button class="portfolio-tab" id="tab-ui-design" type="button" role="tab" aria-selected="false" aria-controls="panel-ui-design" tabindex="-1">UI Design</button>
+    </div>
+
+    <div class="portfolio-panels">
+      <div class="portfolio-panel" id="panel-scripting" role="tabpanel" aria-labelledby="tab-scripting" tabindex="0">
+      <section class="showcase-section" id="video-showcase" aria-labelledby="showcase-title">
+        <div class="showcase-heading">
+          <div>
+            <p class="section-kicker">01 / PORTFOLIO</p>
+            <h2 id="showcase-title">Video Showcase</h2>
+          </div>
+          <p class="showcase-intro">A closer look at the systems, mechanics, and development behind my work.</p>
         </div>
-        <p class="showcase-intro">A closer look at the systems, mechanics, and development behind my work.</p>
+  
+        <div class="showcase-list" aria-label="Portfolio video demonstrations">
+          <article class="showcase-row">
+            <div class="showcase-video">
+              <video controls preload="auto" playsinline data-preload>
+                <source src="https://github.com/user-attachments/assets/99c36c64-ab07-4a4f-b8c8-8a21a72f0f06" type="video/mp4">
+              </video>
+              <span class="showcase-index">01</span>
+            </div>
+            <div class="showcase-copy">
+              <p class="showcase-category">GAMEPLAY SYSTEMS</p>
+              <h3>Gameplay &amp; Project Demonstration</h3>
+              <p>NPC systems, capture-point mechanics, and a projectile system with Raycast-based parallax error correction.</p>
+            </div>
+          </article>
+  
+          <article class="showcase-row">
+            <div class="showcase-video">
+              <video controls preload="metadata" playsinline data-preload>
+                <source src="https://github.com/user-attachments/assets/7698f92b-146f-45d3-b099-960d38dcb6da" type="video/mp4">
+              </video>
+              <span class="showcase-index">02</span>
+            </div>
+            <div class="showcase-copy">
+              <p class="showcase-category">UI &amp; INPUT</p>
+              <h3>Mobile Controls &amp; Touch Interface</h3>
+              <p>Touch-based controls designed to bring the gameplay experience to mobile devices.</p>
+            </div>
+          </article>
+  
+          <article class="showcase-row">
+            <div class="showcase-video">
+              <video controls preload="metadata" playsinline data-preload>
+                <source src="https://github.com/user-attachments/assets/afefb179-7852-4981-97dd-2f21d3d5ea6f" type="video/mp4">
+              </video>
+              <span class="showcase-index">03</span>
+            </div>
+            <div class="showcase-copy">
+              <p class="showcase-category">PHYSICS</p>
+              <h3>Physics-Driven Vehicle Systems</h3>
+              <p>A custom vehicle suspension system built around Spherecast.</p>
+            </div>
+          </article>
+  
+          <article class="showcase-row">
+            <div class="showcase-video">
+              <video controls preload="metadata" playsinline data-preload>
+                <source src="https://github.com/user-attachments/assets/1647a568-8cd7-4b50-94de-d0b607290610" type="video/mp4">
+              </video>
+              <span class="showcase-index">04</span>
+            </div>
+            <div class="showcase-copy">
+              <p class="showcase-category">GAMEPLAY FLOW</p>
+              <h3>Team Selection &amp; Player Spawning</h3>
+              <p>Players can spawn at different locations based on the capture points controlled by their team.</p>
+            </div>
+          </article>
+  
+          <article class="showcase-row">
+            <div class="showcase-video">
+              <video controls preload="metadata" playsinline data-preload>
+                <source src="https://github.com/user-attachments/assets/bbd83697-1c7f-41c5-883f-3abcf94796ac" type="video/mp4">
+              </video>
+              <span class="showcase-index">05</span>
+            </div>
+            <div class="showcase-copy">
+              <p class="showcase-category">DATA &amp; PERSISTENCE</p>
+              <h3>Player Data Saving &amp; Loading</h3>
+              <p>Persistent player data handling with saving and loading.</p>
+            </div>
+          </article>
+        </div>    </section>
       </div>
-
-      <div class="showcase-list" aria-label="Portfolio video demonstrations">
-        <article class="showcase-row">
-          <div class="showcase-video">
-            <video controls preload="auto" playsinline data-preload>
-              <source src="https://github.com/user-attachments/assets/99c36c64-ab07-4a4f-b8c8-8a21a72f0f06" type="video/mp4">
-            </video>
-            <span class="showcase-index">01</span>
-          </div>
-          <div class="showcase-copy">
-            <p class="showcase-category">GAMEPLAY SYSTEMS</p>
-            <h3>Gameplay &amp; Project Demonstration</h3>
-            <p>NPC systems, capture-point mechanics, and a projectile system with Raycast-based parallax error correction.</p>
-          </div>
-        </article>
-
-        <article class="showcase-row">
-          <div class="showcase-video">
-            <video controls preload="metadata" playsinline data-preload>
-              <source src="https://github.com/user-attachments/assets/7698f92b-146f-45d3-b099-960d38dcb6da" type="video/mp4">
-            </video>
-            <span class="showcase-index">02</span>
-          </div>
-          <div class="showcase-copy">
-            <p class="showcase-category">UI &amp; INPUT</p>
-            <h3>Mobile Controls &amp; Touch Interface</h3>
-            <p>Touch-based controls designed to bring the gameplay experience to mobile devices.</p>
-          </div>
-        </article>
-
-        <article class="showcase-row">
-          <div class="showcase-video">
-            <video controls preload="metadata" playsinline data-preload>
-              <source src="https://github.com/user-attachments/assets/afefb179-7852-4981-97dd-2f21d3d5ea6f" type="video/mp4">
-            </video>
-            <span class="showcase-index">03</span>
-          </div>
-          <div class="showcase-copy">
-            <p class="showcase-category">PHYSICS</p>
-            <h3>Physics-Driven Vehicle Systems</h3>
-            <p>A custom vehicle suspension system built around Spherecast.</p>
-          </div>
-        </article>
-
-        <article class="showcase-row">
-          <div class="showcase-video">
-            <video controls preload="metadata" playsinline data-preload>
-              <source src="https://github.com/user-attachments/assets/1647a568-8cd7-4b50-94de-d0b607290610" type="video/mp4">
-            </video>
-            <span class="showcase-index">04</span>
-          </div>
-          <div class="showcase-copy">
-            <p class="showcase-category">GAMEPLAY FLOW</p>
-            <h3>Team Selection &amp; Player Spawning</h3>
-            <p>Players can spawn at different locations based on the capture points controlled by their team.</p>
-          </div>
-        </article>
-
-        <article class="showcase-row">
-          <div class="showcase-video">
-            <video controls preload="metadata" playsinline data-preload>
-              <source src="https://github.com/user-attachments/assets/bbd83697-1c7f-41c5-883f-3abcf94796ac" type="video/mp4">
-            </video>
-            <span class="showcase-index">05</span>
-          </div>
-          <div class="showcase-copy">
-            <p class="showcase-category">DATA &amp; PERSISTENCE</p>
-            <h3>Player Data Saving &amp; Loading</h3>
-            <p>Persistent player data handling with saving and loading.</p>
-          </div>
-        </article>
-      </div>    </section>
+      <section class="portfolio-empty" id="panel-modeling" role="tabpanel" aria-labelledby="tab-modeling" tabindex="0" hidden>
+        <p class="section-kicker">02 / 3D MODELING</p>
+        <h2>3D Modeling</h2>
+        <p>Projects will appear here.</p>
+      </section>
+      <section class="portfolio-empty" id="panel-ui-design" role="tabpanel" aria-labelledby="tab-ui-design" tabindex="0" hidden>
+        <p class="section-kicker">03 / UI DESIGN</p>
+        <h2>UI Design</h2>
+        <p>Projects will appear here.</p>
+      </section>
+    </div>
   </main>
 <script>
   const showcaseVideos = document.querySelectorAll(".showcase-video video[data-preload]");
@@ -147,6 +172,47 @@
       video.preload = "auto";
       video.load();
     });
+  }
+  const tabs = Array.from(document.querySelectorAll(".portfolio-tab"));
+
+  function activateTab(tab, moveFocus = false) {
+    tabs.forEach(item => {
+      const selected = item === tab;
+      item.classList.toggle("is-active", selected);
+      item.setAttribute("aria-selected", String(selected));
+      item.tabIndex = selected ? 0 : -1;
+      document.getElementById(item.getAttribute("aria-controls")).hidden = !selected;
+    });
+
+    if (moveFocus) tab.focus();
+  }
+
+  tabs.forEach((tab, index) => {
+    tab.addEventListener("click", () => activateTab(tab));
+    tab.addEventListener("keydown", event => {
+      let nextIndex;
+
+      if (event.key === "ArrowRight") nextIndex = (index + 1) % tabs.length;
+      if (event.key === "ArrowLeft") nextIndex = (index - 1 + tabs.length) % tabs.length;
+      if (event.key === "Home") nextIndex = 0;
+      if (event.key === "End") nextIndex = tabs.length - 1;
+
+      if (nextIndex !== undefined) {
+        event.preventDefault();
+        activateTab(tabs[nextIndex], true);
+      }
+    });
+  });
+
+  const scrollCue = document.getElementById("scroll-cue");
+  if (scrollCue) {
+    const hideScrollCue = () => {
+      scrollCue.classList.add("is-hidden");
+      window.removeEventListener("scroll", hideScrollCue);
+    };
+
+    window.addEventListener("scroll", hideScrollCue, { passive: true });
+    window.setTimeout(hideScrollCue, 7000);
   }
 </script>
 </body>
