@@ -108,7 +108,7 @@ body {
 
 .card-grid {
   display: grid;
-  grid-template-columns: max-content minmax(0, 1fr);
+  grid-template-columns: minmax(0, 1fr) 360px;
   gap: 28px;
   margin-top: 28px;
   align-items: stretch;
@@ -123,14 +123,15 @@ body {
 }
 
 .experience-card {
-  width: fit-content;
-  max-width: 100%;
-  border: 1px solid var(--border);
+  border: 0;
+}
+
+.projects-card {
   border-radius: 12px;
   transition: border-color 180ms ease, background-color 180ms ease, transform 180ms ease;
 }
 
-.experience-card:hover {
+.projects-card:hover {
   border-color: rgba(134, 85, 217, 0.65);
   background: #08060b;
   transform: translateY(-2px);
@@ -226,8 +227,11 @@ body {
   }
 
   .experience-card {
-    width: 100%;
     padding-left: 24px;
+  }
+
+  .projects-card {
+    width: 100%;
   }
 
   .software-list {
