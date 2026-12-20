@@ -88,6 +88,16 @@ body {
   letter-spacing: 0.015em;
 }
 
+.hero-name::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -10px;
+  width: 100%;
+  height: 2px;
+  background: var(--accent);
+}
+
 .hero-role {
   bottom: 34px;
   font-family: "Agency FB", "Arial Narrow", Arial, sans-serif;
