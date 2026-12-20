@@ -84,8 +84,8 @@ body {
 
 .hero-name {
   top: 34px;
-  padding: 9px 12px 11px;
-  border: 1px solid rgba(134, 85, 217, 0.62);
+  font-family: "Oxanium", sans-serif;
+  font-weight: 600;
   font-size: clamp(42px, 5vw, 68px);
   letter-spacing: 0.015em;
 }
