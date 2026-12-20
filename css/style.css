@@ -908,3 +908,48 @@ body {
     font-size: 16px;
   }
 }
+
+
+.modeling-shading-card {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 20px;
+  padding: clamp(20px, 3vw, 36px);
+  overflow: hidden;
+  border: 1px solid var(--border);
+  background: #050505;
+}
+
+.modeling-shading-card[hidden] {
+  display: none !important;
+}
+
+.modeling-shading-card img {
+  display: block;
+  width: 100%;
+  max-height: 560px;
+  object-fit: contain;
+  opacity: 0;
+}
+
+.modeling-shading-card.is-visible img {
+  animation: modeling-logo-fade-in 800ms ease-out forwards;
+}
+
+@media (max-width: 760px) {
+  .modeling-shading-card {
+    margin-top: 14px;
+    padding: 16px;
+  }
+  .modeling-shading-card img {
+    max-height: 360px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .modeling-shading-card.is-visible img {
+    animation: none;
+    opacity: 1;
+  }
+}

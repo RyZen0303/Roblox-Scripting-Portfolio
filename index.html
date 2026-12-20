@@ -44,8 +44,11 @@
       </div>
       <div class="modeling-gallery">
         <img src="assets/3D%20Modeling%20pic/RSRKnife.png" alt="3D model of the RSR Knife naval vessel">
-        <img src="assets/3D%20Modeling%20pic/Shading.png" alt="Shading render of the RSR Knife naval vessel">
       </div>
+    </section>
+
+    <section class="modeling-shading-card" id="modeling-shading-card" aria-label="Shading render" hidden>
+      <img src="assets/3D%20Modeling%20pic/Shading.png" alt="Shading render of the RSR Knife naval vessel">
     </section>
 
     <section class="card-grid" aria-label="Portfolio sections">
@@ -195,17 +198,23 @@
     page.classList.toggle("is-non-scripting", tab.id !== "tab-scripting");
     page.classList.toggle("is-modeling", tab.id === "tab-modeling");
     const modelingFeature = document.getElementById("modeling-feature");
+    const shadingCard = document.getElementById("modeling-shading-card");
     const blenderLogo = document.getElementById("blender-logo");
     const modelingImage = modelingFeature.querySelector("img");
+    const shadingImage = shadingCard.querySelector("img");
     const isModeling = tab.id === "tab-modeling";
 
     blenderLogo.hidden = !isModeling;
     modelingFeature.classList.remove("is-visible");
+    shadingCard.classList.remove("is-visible");
     modelingFeature.hidden = !isModeling;
+    shadingCard.hidden = !isModeling;
 
     if (isModeling) {
       void modelingImage.offsetWidth;
+      void shadingImage.offsetWidth;
       modelingFeature.classList.add("is-visible");
+      shadingCard.classList.add("is-visible");
     }
 
     tabs.forEach(item => {
