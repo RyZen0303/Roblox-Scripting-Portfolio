@@ -1,5 +1,6 @@
 :root {
-  --page-bg: #080808;
+  color-scheme: dark;
+  --page-bg: #000;
   --card-bg: #000;
   --text: #f2f2f2;
   --muted: #999;
@@ -17,35 +18,32 @@
   box-sizing: border-box;
 }
 
-html {
+html,
+body {
   min-height: 100%;
-  background: var(--page-bg);
+  background: #000;
 }
 
 body {
   min-height: 100vh;
   margin: 0;
-  background: var(--page-bg);
   color: var(--text);
   font-family: Arial, sans-serif;
 }
 
 .page {
-  width: calc(100% - 64px);
-  max-width: 1440px;
-  margin: 32px auto;
+  width: min(100% - 80px, 1320px);
+  margin: 40px auto 64px;
 }
 
 .hero-card {
   position: relative;
   isolation: isolate;
   width: 100%;
-  height: 50vh;
-  min-height: 420px;
-  max-height: 680px;
+  height: clamp(420px, 52vw, 620px);
   overflow: hidden;
   border: 1px solid var(--border);
-  background: #111;
+  background: #000;
 }
 
 .hero-video {
@@ -63,14 +61,14 @@ body {
   z-index: -1;
   inset: 0;
   background:
-    linear-gradient(to top, #000 0%, rgba(0, 0, 0, 0.96) 14%, rgba(0, 0, 0, 0.72) 32%, rgba(0, 0, 0, 0.24) 58%, transparent 82%),
-    linear-gradient(to bottom, rgba(0, 0, 0, 0.22), transparent 24%);
+    linear-gradient(to top, #000 0%, rgba(0, 0, 0, 0.92) 16%, rgba(0, 0, 0, 0.56) 38%, transparent 76%),
+    linear-gradient(to bottom, rgba(0, 0, 0, 0.24), transparent 26%);
 }
 
 .hero-name,
 .hero-role {
   position: absolute;
-  left: 34px;
+  left: 38px;
   margin: 0;
   color: var(--text);
   font-family: "Agency FB", "Arial Narrow", Arial, sans-serif;
@@ -79,46 +77,47 @@ body {
 }
 
 .hero-name {
-  top: 28px;
-  font-size: clamp(38px, 5vw, 64px);
+  top: 34px;
+  font-size: clamp(42px, 5vw, 68px);
   letter-spacing: 0.015em;
 }
 
 .hero-role {
-  bottom: 30px;
-  font-size: clamp(46px, 7vw, 88px);
+  bottom: 34px;
+  font-size: clamp(52px, 7vw, 92px);
   letter-spacing: 0.01em;
 }
 
 .card-grid {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 18px;
-  margin-top: 18px;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 28px;
+  margin-top: 28px;
+  align-items: stretch;
 }
 
 .info-card {
+  min-width: 0;
   min-height: 230px;
-  padding: 28px 30px;
+  padding: 30px;
   border: 1px solid var(--border);
   background: var(--card-bg);
 }
 
 .experience-card {
   border: 0;
-  padding-left: 0;
 }
 
 .info-card h2 {
-  margin: 0 0 28px;
+  margin: 0 0 30px;
   font-family: "Agency FB", "Arial Narrow", Arial, sans-serif;
-  font-size: clamp(30px, 3vw, 42px);
+  font-size: clamp(32px, 3vw, 44px);
   font-weight: 500;
   line-height: 1;
 }
 
 .card-kicker {
-  margin: 0 0 34px;
+  margin: 0 0 30px;
   color: var(--accent);
   font-size: 11px;
   font-weight: 700;
@@ -130,14 +129,14 @@ body {
   margin: 0;
   color: var(--muted);
   font-size: 14px;
-  line-height: 1.6;
+  line-height: 1.7;
 }
 
 .software-list {
   display: flex;
   align-items: center;
   flex-wrap: wrap;
-  gap: 34px;
+  gap: 32px 40px;
 }
 
 .software-item {
@@ -156,51 +155,47 @@ body {
   object-fit: contain;
 }
 
-@media (max-width: 640px) {
+@media (max-width: 760px) {
   .page {
-    width: calc(100% - 28px);
-    margin: 14px auto;
+    width: calc(100% - 36px);
+    margin: 18px auto 40px;
   }
 
   .hero-card {
-    min-height: 380px;
-    height: 50vh;
+    height: 52vh;
+    min-height: 360px;
   }
 
   .hero-name,
   .hero-role {
-    left: 22px;
+    left: 24px;
   }
 
   .hero-name {
-    top: 22px;
+    top: 24px;
   }
 
   .hero-role {
-    bottom: 22px;
+    bottom: 24px;
   }
 
   .card-grid {
     grid-template-columns: 1fr;
     gap: 12px;
-    margin-top: 12px;
+    margin-top: 16px;
   }
 
   .info-card {
-    min-height: 200px;
+    min-height: 190px;
     padding: 24px;
   }
 
   .experience-card {
-    padding-left: 0;
-  }
-
-  .card-kicker {
-    margin-bottom: 26px;
+    padding-left: 24px;
   }
 
   .software-list {
-    gap: 22px;
+    gap: 20px 28px;
   }
 }
 
