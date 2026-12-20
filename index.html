@@ -167,10 +167,32 @@
         </div>    </section>
       </div>
       <section id="panel-modeling" role="tabpanel" aria-labelledby="tab-modeling" tabindex="0" hidden></section>
-      <section class="portfolio-empty" id="panel-ui-design" role="tabpanel" aria-labelledby="tab-ui-design" tabindex="0" hidden>
-        <p class="section-kicker">03 / UI DESIGN</p>
-        <h2>UI Design</h2>
-        <p>Projects will appear here.</p>
+      <section class="ui-design-panel" id="panel-ui-design" role="tabpanel" aria-labelledby="tab-ui-design" tabindex="0" hidden>
+        <div class="ui-design-heading">
+          <div>
+            <p class="section-kicker">03 / UI DESIGN</p>
+            <h2>Interface Design</h2>
+          </div>
+          <p>Interfaces shaped around clarity, visual hierarchy, and purposeful motion.</p>
+        </div>
+
+        <article class="ui-feature">
+          <div class="ui-feature-screen">
+            <video controls muted playsinline preload="metadata">
+              <source src="assets/videos/AhodUI.mp4" type="video/mp4">
+            </video>
+            <span class="ui-screen-tag">UI / INTERFACE</span>
+            <span class="ui-screen-index">01</span>
+          </div>
+          <div class="ui-feature-copy">
+            <span class="ui-live-mark" aria-hidden="true"></span>
+            <p class="ui-feature-label">SELECTED WORK</p>
+            <h3>Designed to communicate.</h3>
+            <p>From layout and visual hierarchy to motion details, every element has a purpose.</p>
+            <div class="ui-feature-rule"><span></span></div>
+            <p class="ui-feature-foot">DESIGN STUDY <span>•</span> 01 PROJECT</p>
+          </div>
+        </article>
       </section>
     </div>
   </main>
@@ -202,6 +224,7 @@
     const page = document.querySelector(".page");
     page.classList.toggle("is-non-scripting", tab.id !== "tab-scripting");
     page.classList.toggle("is-modeling", tab.id === "tab-modeling");
+    page.classList.toggle("is-ui-design", tab.id === "tab-ui-design");
     const modelingFeature = document.getElementById("modeling-feature");
     const shadingCard = document.getElementById("modeling-shading-card");
     const blenderLogo = document.getElementById("blender-logo");
