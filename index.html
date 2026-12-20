@@ -176,6 +176,8 @@
   const tabs = Array.from(document.querySelectorAll(".portfolio-tab"));
 
   function activateTab(tab, moveFocus = false) {
+    document.querySelector(".page").classList.toggle("is-non-scripting", tab.id !== "tab-scripting");
+
     tabs.forEach(item => {
       const selected = item === tab;
       item.classList.toggle("is-active", selected);

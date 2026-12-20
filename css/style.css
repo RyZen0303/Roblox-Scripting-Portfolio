@@ -621,13 +621,13 @@ body {
   position: relative;
   flex: 1 1 0;
   min-width: 0;
-  padding: 0 12px 9px;
+  padding: 0 8px 7px;
   text-align: center;
   border: 0;
   background: transparent;
   color: var(--muted);
   font-family: "Agency FB", "Arial Narrow", Arial, sans-serif;
-  font-size: 18px;
+  font-size: 15px;
   letter-spacing: 0.035em;
   text-transform: uppercase;
   cursor: pointer;
@@ -711,7 +711,7 @@ body {
   }
 
   .portfolio-tab {
-    font-size: clamp(15px, 4vw, 17px);
+    font-size: clamp(13px, 3.5vw, 14px);
   }
 
   .portfolio-empty {
@@ -728,4 +728,9 @@ body {
   .scroll-cue {
     transition: none;
   }
+}
+
+
+.page.is-non-scripting .hero-card {
+  display: none;
 }
