@@ -85,11 +85,12 @@ body {
 
 .hero-wing-left {
   left: -22px;
+  transform: rotate(-12deg);
 }
 
 .hero-wing-right {
   right: -22px;
-  transform: scaleX(-1);
+  transform: rotate(12deg) scaleX(-1);
 }
 
 .hero-name,
@@ -150,6 +151,9 @@ body {
 }
 
 .projects-card {
+  display: block;
+  color: inherit;
+  text-decoration: none;
   position: relative;
   isolation: isolate;
   overflow: hidden;
@@ -475,5 +479,73 @@ body {
   .showcase-copy h3 {
     margin-bottom: 10px;
     font-size: 32px;
+  }
+}
+
+
+.past-work-page {
+  padding-top: 8px;
+}
+
+.back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--muted);
+  font-family: "Oxanium", sans-serif;
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  text-decoration: none;
+  transition: color 180ms ease;
+}
+
+.back-link:hover {
+  color: var(--text);
+}
+
+.back-link span {
+  color: var(--accent);
+  font-size: 20px;
+}
+
+.past-work-heading {
+  margin: 76px 0 48px;
+}
+
+.past-work-heading h1 {
+  margin: 0 0 16px;
+  font-family: "Agency FB", "Arial Narrow", Arial, sans-serif;
+  font-size: clamp(52px, 7vw, 88px);
+  font-weight: 500;
+  line-height: 0.95;
+}
+
+.past-work-heading > p:last-child {
+  margin: 0;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.past-work-list .showcase-row {
+  grid-template-columns: minmax(0, 0.675fr) minmax(260px, 1.525fr);
+}
+
+.past-work-list .showcase-copy h2 {
+  margin: 0 0 16px;
+  color: var(--text);
+  font-family: "Agency FB", "Arial Narrow", Arial, sans-serif;
+  font-size: clamp(30px, 3.2vw, 42px);
+  font-weight: 500;
+  line-height: 1.02;
+}
+
+@media (max-width: 760px) {
+  .past-work-heading {
+    margin: 56px 0 32px;
+  }
+
+  .past-work-list .showcase-row {
+    grid-template-columns: 1fr;
   }
 }
