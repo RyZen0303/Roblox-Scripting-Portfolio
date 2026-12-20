@@ -76,20 +76,20 @@ body {
 .hero-wing {
   position: absolute;
   z-index: 0;
-  bottom: -18px;
-  width: 64px;
+  bottom: -22px;
+  width: 88px;
   height: auto;
   opacity: 0.88;
   pointer-events: none;
 }
 
 .hero-wing-left {
-  left: -22px;
+  left: -30px;
   transform: rotate(-12deg);
 }
 
 .hero-wing-right {
-  right: -22px;
+  right: -30px;
   transform: rotate(12deg) scaleX(-1);
 }
 
@@ -268,16 +268,16 @@ body {
   }
 
   .hero-wing {
-    width: 48px;
-    bottom: -14px;
+    width: 64px;
+    bottom: -17px;
   }
 
   .hero-wing-left {
-    left: -16px;
+    left: -20px;
   }
 
   .hero-wing-right {
-    right: -16px;
+    right: -20px;
   }
 
   .hero-name {
