@@ -53,86 +53,114 @@
         <p class="showcase-intro">A closer look at the systems, mechanics, and development behind my work.</p>
       </div>
 
-      <div class="showcase-track" aria-label="Portfolio video demonstrations">
-        <article class="showcase-card">
+      <div class="showcase-list" aria-label="Portfolio video demonstrations">
+        <article class="showcase-row">
           <div class="showcase-video">
-            <video controls preload="none" playsinline>
+            <video controls preload="auto" playsinline data-preload>
               <source src="https://github.com/user-attachments/assets/99c36c64-ab07-4a4f-b8c8-8a21a72f0f06" type="video/mp4">
             </video>
             <span class="showcase-index">01</span>
           </div>
           <div class="showcase-copy">
+            <p class="showcase-category">GAMEPLAY SYSTEMS</p>
             <h3>Gameplay &amp; Project Demonstration</h3>
             <p>NPC systems, capture-point mechanics, and a projectile system with Raycast-based parallax error correction.</p>
           </div>
         </article>
 
-        <article class="showcase-card">
+        <article class="showcase-row">
           <div class="showcase-video">
-            <video controls preload="none" playsinline>
+            <video controls preload="metadata" playsinline data-preload>
               <source src="https://github.com/user-attachments/assets/7698f92b-146f-45d3-b099-960d38dcb6da" type="video/mp4">
             </video>
             <span class="showcase-index">02</span>
           </div>
           <div class="showcase-copy">
+            <p class="showcase-category">UI &amp; INPUT</p>
             <h3>Mobile Controls &amp; Touch Interface</h3>
             <p>Touch-based controls designed to bring the gameplay experience to mobile devices.</p>
           </div>
         </article>
 
-        <article class="showcase-card">
+        <article class="showcase-row">
           <div class="showcase-video">
-            <video controls preload="none" playsinline>
+            <video controls preload="metadata" playsinline data-preload>
               <source src="https://github.com/user-attachments/assets/afefb179-7852-4981-97dd-2f21d3d5ea6f" type="video/mp4">
             </video>
             <span class="showcase-index">03</span>
           </div>
           <div class="showcase-copy">
+            <p class="showcase-category">PHYSICS</p>
             <h3>Physics-Driven Vehicle Systems</h3>
             <p>A custom vehicle suspension system built around Spherecast.</p>
           </div>
         </article>
 
-        <article class="showcase-card">
+        <article class="showcase-row">
           <div class="showcase-video">
-            <video controls preload="none" playsinline>
+            <video controls preload="metadata" playsinline data-preload>
               <source src="https://github.com/user-attachments/assets/1647a568-8cd7-4b50-94de-d0b607290610" type="video/mp4">
             </video>
             <span class="showcase-index">04</span>
           </div>
           <div class="showcase-copy">
+            <p class="showcase-category">GAMEPLAY FLOW</p>
             <h3>Team Selection &amp; Player Spawning</h3>
             <p>Players can spawn at different locations based on the capture points controlled by their team.</p>
           </div>
         </article>
 
-        <article class="showcase-card">
+        <article class="showcase-row">
           <div class="showcase-video">
-            <video controls preload="none" playsinline>
+            <video controls preload="metadata" playsinline data-preload>
               <source src="https://github.com/user-attachments/assets/aa7312ad-89d2-4704-9cd3-e3130ce79d63" type="video/mp4">
             </video>
             <span class="showcase-index">05</span>
           </div>
           <div class="showcase-copy">
+            <p class="showcase-category">FREELANCE WORK</p>
             <h3>Viewmodel, Camera &amp; ADS</h3>
             <p>My first freelance project, focused on viewmodel behavior, camera handling, and aiming down sights.</p>
           </div>
         </article>
 
-        <article class="showcase-card">
+        <article class="showcase-row">
           <div class="showcase-video">
-            <video controls preload="none" playsinline>
+            <video controls preload="metadata" playsinline data-preload>
               <source src="https://github.com/user-attachments/assets/bbd83697-1c7f-41c5-883f-3abcf94796ac" type="video/mp4">
             </video>
             <span class="showcase-index">06</span>
           </div>
           <div class="showcase-copy">
+            <p class="showcase-category">DATA &amp; PERSISTENCE</p>
             <h3>Player Data Saving &amp; Loading</h3>
             <p>Persistent player data handling with saving and loading.</p>
           </div>
         </article>
-      </div>
-    </section>
+      </div>    </section>
   </main>
+<script>
+  const showcaseVideos = document.querySelectorAll(".showcase-video video[data-preload]");
+
+  if ("IntersectionObserver" in window) {
+    const videoObserver = new IntersectionObserver((entries, observer) => {
+      entries.forEach(entry => {
+        if (!entry.isIntersecting) return;
+
+        const video = entry.target;
+        video.preload = "auto";
+        video.load();
+        observer.unobserve(video);
+      });
+    }, { rootMargin: "500px 0px" });
+
+    showcaseVideos.forEach(video => videoObserver.observe(video));
+  } else {
+    showcaseVideos.forEach(video => {
+      video.preload = "auto";
+      video.load();
+    });
+  }
+</script>
 </body>
 </html>

@@ -291,7 +291,7 @@ body {
   align-items: end;
   justify-content: space-between;
   gap: 32px;
-  margin-bottom: 28px;
+  margin-bottom: 38px;
 }
 
 .section-kicker {
@@ -318,31 +318,18 @@ body {
   line-height: 1.6;
 }
 
-.showcase-track {
+.showcase-list {
   display: grid;
-  grid-auto-columns: clamp(280px, 34vw, 440px);
-  grid-auto-flow: column;
-  gap: 18px;
-  overflow-x: auto;
-  overscroll-behavior-inline: contain;
-  padding: 2px 2px 18px;
-  scroll-snap-type: x mandatory;
-  scrollbar-color: #45404d transparent;
-  scrollbar-width: thin;
+  gap: 28px;
 }
 
-.showcase-card {
-  min-width: 0;
-  overflow: hidden;
-  border: 1px solid var(--border);
-  background: #080808;
-  scroll-snap-align: start;
-  transition: border-color 180ms ease, transform 180ms ease;
-}
-
-.showcase-card:hover {
-  border-color: rgba(134, 85, 217, 0.55);
-  transform: translateY(-3px);
+.showcase-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(260px, 0.85fr);
+  align-items: center;
+  gap: clamp(28px, 4vw, 64px);
+  padding: 0 0 28px;
+  border-bottom: 1px solid var(--border);
 }
 
 .showcase-video {
@@ -350,6 +337,7 @@ body {
   overflow: hidden;
   aspect-ratio: 16 / 9;
   background: #050505;
+  border: 1px solid #242424;
 }
 
 .showcase-video video {
@@ -372,24 +360,33 @@ body {
 }
 
 .showcase-copy {
-  min-height: 126px;
-  padding: 18px 20px 20px;
+  min-width: 0;
+  padding: 12px 0;
+}
+
+.showcase-category {
+  margin: 0 0 16px !important;
+  color: var(--accent) !important;
+  font-size: 10px !important;
+  font-weight: 700;
+  letter-spacing: 0.16em;
 }
 
 .showcase-copy h3 {
-  margin: 0 0 10px;
+  margin: 0 0 16px;
   color: var(--text);
   font-family: "Agency FB", "Arial Narrow", Arial, sans-serif;
-  font-size: 26px;
+  font-size: clamp(30px, 3.2vw, 42px);
   font-weight: 500;
-  line-height: 1.05;
+  line-height: 1.02;
 }
 
 .showcase-copy p {
+  max-width: 440px;
   margin: 0;
   color: var(--muted);
-  font-size: 12px;
-  line-height: 1.65;
+  font-size: 13px;
+  line-height: 1.75;
 }
 
 @media (max-width: 760px) {
@@ -400,20 +397,33 @@ body {
 
   .showcase-heading {
     display: block;
-    margin-bottom: 20px;
+    margin-bottom: 28px;
   }
 
   .showcase-intro {
     margin-top: 14px;
   }
 
-  .showcase-track {
-    grid-auto-columns: min(82vw, 380px);
-    gap: 12px;
+  .showcase-list {
+    gap: 24px;
+  }
+
+  .showcase-row {
+    grid-template-columns: 1fr;
+    gap: 16px;
+    padding-bottom: 24px;
   }
 
   .showcase-copy {
-    min-height: 120px;
-    padding: 16px;
+    padding: 0 2px;
+  }
+
+  .showcase-category {
+    margin-bottom: 10px !important;
+  }
+
+  .showcase-copy h3 {
+    margin-bottom: 10px;
+    font-size: 32px;
   }
 }
