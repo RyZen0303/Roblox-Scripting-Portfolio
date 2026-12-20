@@ -68,7 +68,7 @@ body {
   z-index: -1;
   inset: 0;
   background:
-    linear-gradient(to top, #000 0%, rgba(0, 0, 0, 0.97) 24%, rgba(0, 0, 0, 0.78) 46%, rgba(0, 0, 0, 0.30) 66%, transparent 82%),
+    linear-gradient(to top, #000 0%, rgba(0, 0, 0, 0.90) 20%, rgba(0, 0, 0, 0.68) 42%, rgba(0, 0, 0, 0.24) 64%, transparent 82%),
     linear-gradient(to bottom, rgba(0, 0, 0, 0.24), transparent 26%);
   clip-path: inset(0);
 }
@@ -85,11 +85,14 @@ body {
 
 .hero-wing-left {
   left: -22px;
+  transform: rotate(-12deg);
+  transform-origin: bottom center;
 }
 
 .hero-wing-right {
   right: -22px;
-  transform: scaleX(-1);
+  transform: scaleX(-1) rotate(12deg);
+  transform-origin: bottom center;
 }
 
 .hero-name,
@@ -149,49 +152,34 @@ body {
   background: transparent;
 }
 
-.projects-card {
-  position: relative;
-  isolation: isolate;
-  overflow: hidden;
+.past-work-card {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  min-height: 0;
   border-radius: 12px;
-  background: #08060b url("https://images.unsplash.com/photo-1633886038290-6023143cd3ba?auto=format&fit=crop&fm=jpg&ixlib=rb-4.1.0&q=85&w=1600") center / cover no-repeat;
-  transition: border-color 180ms ease, background-color 180ms ease, transform 180ms ease;
+  border-color: rgba(134, 85, 217, 0.35);
+  background: rgba(5, 4, 8, 0.9);
 }
 
-.projects-card::before {
-  content: "";
-  position: absolute;
-  z-index: -1;
-  inset: 0;
-  background: linear-gradient(90deg, rgba(0, 0, 0, 0.94), rgba(0, 0, 0, 0.72) 58%, rgba(0, 0, 0, 0.35));
-  transition: background-color 180ms ease;
+.past-work-card h2 {
+  margin: 0;
 }
 
-.card-arrow {
-  position: absolute;
-  top: 50%;
-  right: 28px;
-  color: var(--text);
-  font-family: "Oxanium", sans-serif;
-  font-size: 36px;
-  font-weight: 300;
-  line-height: 1;
-  transform: translateY(-50%);
-  transition: transform 180ms ease, color 180ms ease;
+.past-work-card > p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.55;
 }
 
-.projects-card:hover .card-arrow {
-  color: var(--accent);
-  transform: translate(4px, -50%);
-}
-
-.projects-card:hover {
-  border-color: rgba(134, 85, 217, 0.65);
-  transform: translateY(-2px);
-}
-
-.projects-card:hover::before {
-  background: linear-gradient(90deg, rgba(0, 0, 0, 0.88), rgba(0, 0, 0, 0.62) 58%, rgba(0, 0, 0, 0.22));
+.past-work-card video {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  margin-top: auto;
+  background: #000;
+  object-fit: contain;
 }
 
 .info-card h2 {
@@ -300,7 +288,7 @@ body {
     padding-left: 24px;
   }
 
-  .projects-card {
+  .past-work-card {
     width: 100%;
   }
 
