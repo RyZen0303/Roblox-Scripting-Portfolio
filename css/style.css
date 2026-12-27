@@ -70,7 +70,7 @@ body {
   background:
     radial-gradient(ellipse 24% 150% at 0% 18%, transparent 52%, rgba(0, 0, 0, 0.42) 100%),
     radial-gradient(ellipse 24% 150% at 100% 18%, transparent 52%, rgba(0, 0, 0, 0.42) 100%),
-    linear-gradient(to top, #000 0%, rgba(0, 0, 0, 0.72) 12%, rgba(0, 0, 0, 0.32) 22%, transparent 36%);
+    transparent;
   clip-path: inset(0);
 }
 
