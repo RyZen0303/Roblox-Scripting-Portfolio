@@ -67,7 +67,9 @@ body {
   position: absolute;
   z-index: -1;
   inset: 0;
-  background: none;
+  background:
+    radial-gradient(ellipse 82% 115% at 50% 42%, transparent 48%, rgba(0, 0, 0, 0.52) 100%),
+    linear-gradient(to top, #000 0%, #000 8%, rgba(0, 0, 0, 0.62) 17%, rgba(0, 0, 0, 0.18) 29%, transparent 43%);
   clip-path: inset(0);
 }
 
