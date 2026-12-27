@@ -68,7 +68,7 @@ body {
   z-index: -1;
   inset: 0;
   background:
-    linear-gradient(to top, #000 0%, transparent 35%),
+    linear-gradient(to top, #000 0%, transparent 65%),
     linear-gradient(to top, transparent 20%, rgba(0, 0, 0, 0.03) 22.5%, transparent 25%);
   clip-path: inset(0);
 }
