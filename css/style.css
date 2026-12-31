@@ -359,6 +359,78 @@ body {
   line-height: 1.6;
 }
 
+.live-project-cta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  margin: 0 0 34px;
+  padding: 22px 26px;
+  border: 1px solid rgba(134, 85, 217, 0.48);
+  border-left: 3px solid var(--accent);
+  border-radius: 8px;
+  color: var(--text);
+  text-decoration: none;
+  background: linear-gradient(105deg, rgba(77, 42, 132, 0.22), rgba(12, 10, 16, 0.92) 62%);
+  transition: border-color 180ms ease, background-color 180ms ease, transform 180ms ease;
+}
+
+.live-project-cta:hover {
+  border-color: var(--accent);
+  transform: translateY(-2px);
+  background: linear-gradient(105deg, rgba(92, 52, 158, 0.3), rgba(16, 12, 22, 0.96) 68%);
+}
+
+.live-project-cta:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 4px;
+}
+
+.live-project-copy {
+  display: grid;
+  gap: 5px;
+}
+
+.live-project-label {
+  color: var(--accent);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.17em;
+}
+
+.live-project-copy strong {
+  font-family: "Agency FB", "Arial Narrow", Arial, sans-serif;
+  font-size: 30px;
+  font-weight: 500;
+  line-height: 1;
+}
+
+.live-project-description {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.live-project-action {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  padding: 12px 17px;
+  border: 1px solid rgba(172, 139, 231, 0.65);
+  border-radius: 4px;
+  color: #fff;
+  background: rgba(134, 85, 217, 0.2);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  white-space: nowrap;
+}
+
+.live-project-action span {
+  color: #c8afff;
+  font-size: 17px;
+  line-height: 0.7;
+}
+
 .showcase-list {
   display: grid;
   gap: 28px;
@@ -454,6 +526,19 @@ body {
 
   .showcase-intro {
     margin-top: 14px;
+  }
+
+  .live-project-cta {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 16px;
+    padding: 20px;
+    margin-bottom: 28px;
+  }
+
+  .live-project-action {
+    width: 100%;
+    justify-content: space-between;
   }
 
   .showcase-list {
